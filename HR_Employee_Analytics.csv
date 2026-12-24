@@ -1,0 +1,291 @@
+BusinessEntityID,LoginID,JobTitle,HireDate,BirthDate,Gender,MaritalStatus,SalariedFlag,CurrentFlag,DepartmentID,DepartmentName,DepartmentGroup,ShiftName,StartTime,EndTime,Rate,SalesPerformance,PayFrequency,VacationHours,SickLeaveHours
+1,adventure-works\ken0,Chief Executive Officer,2009-01-14,1969-01-29,M,S,1,1,16,Executive,Executive General and Administration,Day,07:00:00,15:00:00,125.5,382.61,2,99,69
+2,adventure-works\terri0,Vice President of Engineering,2008-01-31,1971-08-01,F,S,1,1,1,Engineering,Research and Development,Day,07:00:00,15:00:00,63.4615,"66,081.06",2,1,20
+3,adventure-works\roberto0,Engineering Manager,2007-11-11,1974-11-12,M,M,1,1,1,Engineering,Research and Development,Day,07:00:00,15:00:00,43.2692,"21,454.89",2,2,21
+4,adventure-works\rob0,Senior Tool Designer,2007-12-05,1974-12-23,M,S,0,1,2,Tool Design,Research and Development,Day,07:00:00,15:00:00,29.8462,161.87,2,48,80
+5,adventure-works\gail0,Design Engineer,2008-01-06,1952-09-27,F,M,1,1,1,Engineering,Research and Development,Day,07:00:00,15:00:00,32.6923,"6,189.41",2,5,22
+6,adventure-works\jossef0,Design Engineer,2008-01-24,1959-03-11,M,M,1,1,1,Engineering,Research and Development,Day,07:00:00,15:00:00,32.6923,"4,933.59",2,6,23
+7,adventure-works\dylan0,Research and Development Manager,2009-02-08,1987-02-24,M,M,1,1,6,Research and Development,Research and Development,Day,07:00:00,15:00:00,50.4808,344.69,2,61,50
+8,adventure-works\diane1,Research and Development Engineer,2008-12-29,1986-06-05,F,S,1,1,6,Research and Development,Research and Development,Day,07:00:00,15:00:00,40.8654,269.15,2,62,51
+9,adventure-works\gigi0,Research and Development Engineer,2009-01-16,1979-01-21,F,M,1,1,6,Research and Development,Research and Development,Day,07:00:00,15:00:00,40.8654,264.88,2,63,51
+10,adventure-works\michael6,Research and Development Manager,2009-05-03,1984-11-30,M,M,1,1,6,Research and Development,Research and Development,Day,07:00:00,15:00:00,42.4808,863.95,2,16,64
+11,adventure-works\ovidiu0,Senior Tool Designer,2010-12-05,1978-01-17,M,S,0,1,2,Tool Design,Research and Development,Day,07:00:00,15:00:00,28.8462,"3,731.29",2,7,23
+12,adventure-works\thierry0,Tool Designer,2007-12-11,1959-07-29,M,M,0,1,2,Tool Design,Research and Development,Day,07:00:00,15:00:00,25,"2,410.37",2,9,24
+13,adventure-works\janice0,Tool Designer,2010-12-23,1989-05-28,F,M,0,1,2,Tool Design,Research and Development,Day,07:00:00,15:00:00,25,"2,711.66",2,8,24
+14,adventure-works\michael8,Senior Design Engineer,2010-12-30,1979-06-16,M,S,1,1,1,Engineering,Research and Development,Day,07:00:00,15:00:00,36.0577,"11,919.39",2,3,21
+15,adventure-works\sharon0,Design Engineer,2011-01-18,1961-05-02,F,M,1,1,1,Engineering,Research and Development,Day,07:00:00,15:00:00,32.6923,"7,736.77",2,4,22
+16,adventure-works\david0,Marketing Manager,2007-12-20,1975-03-19,M,S,1,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,37.5,488.1,2,40,40
+17,adventure-works\kevin0,Marketing Assistant,2007-01-26,1987-05-03,M,S,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,13.4615,162.8,2,42,41
+18,adventure-works\john5,Marketing Specialist,2011-02-07,1978-03-06,M,S,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,14.4231,142.22,2,48,44
+19,adventure-works\mary2,Marketing Assistant,2011-02-14,1978-01-29,F,S,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,13.4615,159.01,2,43,41
+20,adventure-works\wanida0,Marketing Assistant,2011-01-07,1975-03-17,F,M,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,13.4615,170.94,2,41,40
+21,adventure-works\terry0,Marketing Specialist,2009-03-02,1986-02-04,M,M,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,14.4231,162.54,2,44,42
+22,adventure-works\sariya0,Marketing Specialist,2008-12-12,1987-05-21,M,S,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,14.4231,158.93,2,45,42
+23,adventure-works\mary0,Marketing Specialist,2009-01-12,1962-09-13,F,M,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,14.4231,151.85,2,46,43
+24,adventure-works\jill0,Marketing Specialist,2009-01-18,1979-06-18,F,M,0,1,4,Marketing,Sales and Marketing,Day,07:00:00,15:00:00,14.4231,148.62,2,47,43
+25,adventure-works\james1,Vice President of Production,2009-02-03,1983-01-07,M,S,1,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,84.1346,526.49,2,64,52
+26,adventure-works\peter0,Production Control Manager,2008-12-01,1982-11-03,M,M,1,1,8,Production Control,Manufacturing,Day,07:00:00,15:00:00,24.5192,289.63,2,43,41
+27,adventure-works\jo0,Production Supervisor - WC60,2008-02-27,1956-10-08,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,108.47,2,80,60
+28,adventure-works\guy1,Production Technician - WC60,2006-06-30,1988-03-13,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,411.55,1,21,30
+29,adventure-works\mark1,Production Technician - WC60,2009-01-23,1979-09-25,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,470.56,1,19,29
+30,adventure-works\britta0,Production Technician - WC60,2009-01-29,1989-09-28,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,685.92,1,14,27
+31,adventure-works\margie0,Production Technician - WC60,2009-01-04,1986-05-20,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,496.7,1,18,29
+32,adventure-works\rebecca0,Production Technician - WC60,2008-12-29,1977-07-10,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,363.64,1,23,31
+33,adventure-works\annik0,Production Technician - WC60,2008-12-17,1976-12-26,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,544.7,1,17,28
+34,adventure-works\suchitra0,Production Technician - WC60,2009-02-16,1987-06-10,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,640.19,1,15,27
+35,adventure-works\brandon0,Production Technician - WC60,2009-02-08,1977-01-10,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,380.17,1,22,31
+36,adventure-works\jose0,Production Technician - WC60,2009-02-10,1984-07-31,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,432.13,1,20,30
+37,adventure-works\chris2,Production Technician - WC60,2009-03-07,1986-08-07,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,578.75,1,16,28
+38,adventure-works\kim1,Production Technician - WC60,2010-01-16,1966-12-14,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,337.6,1,24,32
+39,adventure-works\ed0,Production Technician - WC60,2010-02-05,1971-09-11,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,12.45,324.1,1,25,32
+40,adventure-works\jolynn0,Production Supervisor - WC60,2007-12-26,1956-01-16,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,104.09,2,82,61
+41,adventure-works\bryan0,Production Technician - WC60,2009-01-21,1973-08-27,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,12.45,200.21,1,35,37
+42,adventure-works\james0,Production Technician - WC60,2008-12-27,1984-07-25,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,12.45,170.47,1,39,39
+43,adventure-works\nancy0,Production Technician - WC60,2009-01-02,1988-11-19,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,12.45,206.1,1,34,37
+44,adventure-works\simon0,Production Technician - WC60,2008-12-08,1990-05-17,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,12.45,174.95,1,38,39
+45,adventure-works\thomas0,Production Technician - WC60,2009-02-26,1986-01-10,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,12.45,184.41,1,37,38
+46,adventure-works\eugene1,Production Technician - WC60,2009-02-08,1976-02-10,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,12.45,189.53,1,36,38
+47,adventure-works\andrew0,Production Supervisor - WC10,2009-02-22,1988-09-06,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,154.04,2,65,52
+48,adventure-works\ruth0,Production Technician - WC10,2008-01-06,1956-06-04,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,55.32,1,83,61
+49,adventure-works\barry0,Production Technician - WC10,2008-01-07,1956-03-26,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,49.73,1,88,64
+50,adventure-works\sidney0,Production Technician - WC10,2008-02-02,1956-08-30,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,53.78,1,84,62
+51,adventure-works\jeffrey0,Production Technician - WC10,2008-02-20,1956-07-11,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,53.15,1,85,62
+52,adventure-works\doris0,Production Technician - WC10,2008-03-10,1956-04-04,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,51.7,1,86,63
+53,adventure-works\diane0,Production Technician - WC10,2008-03-28,1956-03-29,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,51.1,1,87,63
+54,adventure-works\bonnie0,Production Technician - WC10,2010-01-01,1986-09-10,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,13.45,49.18,1,89,64
+55,adventure-works\taylor0,Production Supervisor - WC50,2008-02-08,1956-04-01,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,111.7,2,79,59
+56,adventure-works\denise0,Production Technician - WC50,2009-02-05,1988-07-06,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,11,"1,060.56",1,9,24
+57,adventure-works\frank1,Production Technician - WC50,2009-02-23,1971-07-24,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,11,916.32,1,10,25
+58,adventure-works\kendall0,Production Technician - WC50,2008-12-05,1986-05-30,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,11,833.02,1,11,25
+59,adventure-works\bob0,Production Technician - WC50,2008-12-24,1979-08-16,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,11,734.23,1,12,26
+60,adventure-works\pete0,Production Technician - WC50,2009-01-11,1977-02-03,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,11,677.75,1,13,26
+61,adventure-works\diane2,Production Technician - WC50,2009-01-18,1989-08-09,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,11,"1,193.13",1,8,24
+62,adventure-works\john0,Production Supervisor - WC60,2008-03-17,1956-08-07,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,107.13,2,81,60
+63,adventure-works\maciej0,Production Technician - WC60,2010-01-29,1955-01-30,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,246.93,1,30,35
+64,adventure-works\michael7,Production Technician - WC60,2010-02-23,1973-09-05,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,302.19,1,26,33
+65,adventure-works\randy0,Production Technician - WC60,2010-02-23,1970-04-28,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,262.96,1,29,34
+66,adventure-works\karan0,Production Technician - WC60,2009-12-22,1970-03-07,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,272.35,1,28,34
+67,adventure-works\jay0,Production Technician - WC60,2009-03-05,1976-02-11,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,225.07,1,32,36
+68,adventure-works\charles0,Production Technician - WC60,2009-12-03,1971-09-02,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,291,1,27,33
+69,adventure-works\steve0,Production Technician - WC60,2009-02-15,1991-04-06,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,238.97,1,31,35
+70,adventure-works\david2,Production Technician - WC60,2008-12-15,1984-12-29,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,12.45,218.25,1,33,36
+71,adventure-works\michael3,Production Supervisor - WC30,2009-02-15,1989-01-29,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,135.23,2,70,55
+72,adventure-works\steven0,Production Technician - WC30,2008-12-01,1977-05-14,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,9.5,120.64,1,41,40
+73,adventure-works\carole0,Production Technician - WC30,2008-12-19,1983-10-19,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,9.5,114.89,1,42,41
+74,adventure-works\bjorn0,Production Technician - WC30,2009-01-07,1989-11-06,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,9.5,112.22,1,43,41
+75,adventure-works\michiko0,Production Technician - WC30,2009-01-26,1982-06-27,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,9.5,107.06,1,44,42
+76,adventure-works\carol0,Production Technician - WC30,2009-02-12,1988-10-17,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,9.5,104.68,1,45,42
+77,adventure-works\merav0,Production Technician - WC30,2009-03-03,1983-05-13,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,9.5,100.02,1,46,43
+78,adventure-works\reuben0,Production Supervisor - WC40,2008-12-15,1987-08-27,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,129.13,2,72,56
+79,adventure-works\eric1,Production Technician - WC40,2010-01-24,1966-12-08,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,104.13,1,60,50
+80,adventure-works\sandeep0,Production Technician - WC40,2010-01-17,1970-12-03,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,92.42,1,65,52
+81,adventure-works\mihail0,Production Technician - WC40,2009-12-29,1971-03-09,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,93.87,1,64,52
+82,adventure-works\jack1,Production Technician - WC40,2010-03-03,1973-08-29,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,98.79,1,62,51
+83,adventure-works\patrick1,Production Technician - WC40,2010-02-12,1973-12-23,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,102.42,1,61,50
+84,adventure-works\frank3,Production Technician - WC40,2010-02-05,1952-03-02,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,89.3,1,66,53
+85,adventure-works\brian2,Production Technician - WC40,2009-12-11,1970-12-23,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,97.22,1,63,51
+86,adventure-works\ryan0,Production Technician - WC40,2009-01-05,1972-06-13,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,15,108.05,1,59,49
+87,adventure-works\cristian0,Production Supervisor - WC10,2008-12-22,1984-04-11,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,146.62,2,67,53
+88,adventure-works\betsy0,Production Technician - WC10,2009-12-18,1966-12-17,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,13.45,41,1,99,69
+89,adventure-works\patrick0,Production Technician - WC10,2010-02-01,1986-09-10,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,13.45,42.91,1,96,68
+90,adventure-works\danielle0,Production Technician - WC10,2010-02-20,1986-09-07,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,13.45,42.47,1,97,68
+91,adventure-works\kimberly0,Production Technician - WC10,2010-01-12,1986-09-13,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,13.45,44.01,1,95,67
+92,adventure-works\tom0,Production Technician - WC10,2010-03-10,1986-10-01,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,13.45,41.42,1,98,69
+93,adventure-works\kok-ho0,Production Supervisor - WC50,2008-12-27,1980-04-28,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,113.13,2,78,59
+94,adventure-works\russell0,Production Technician - WC50,2008-12-12,1972-11-25,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"1,660.01",1,6,23
+95,adventure-works\jim0,Production Technician - WC50,2008-12-19,1986-09-08,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"11,454.06",1,1,20
+96,adventure-works\elizabeth0,Production Technician - WC50,2009-03-02,1990-01-25,F,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"2,082.56",1,5,22
+97,adventure-works\mandar0,Production Technician - WC50,2009-02-10,1986-03-21,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,#DIV/0!,1,0,20
+98,adventure-works\sameer0,Production Technician - WC50,2009-02-11,1978-06-26,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"2,603.19",1,4,22
+99,adventure-works\nuan0,Production Technician - WC50,2009-01-06,1979-03-29,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"5,454.31",1,2,21
+100,adventure-works\lolan0,Production Technician - WC50,2009-01-12,1973-01-24,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"1,422.86",1,7,23
+101,adventure-works\houman0,Production Technician - WC50,2009-01-25,1971-08-30,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,11,"3,636.21",1,3,21
+102,adventure-works\zheng0,Production Supervisor - WC10,2008-12-03,1983-10-26,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,148.84,2,66,53
+103,adventure-works\ebru0,Production Technician - WC10,2009-12-06,1986-09-22,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,13.45,45.63,1,93,66
+104,adventure-works\mary1,Production Technician - WC10,2009-12-25,1986-09-19,F,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,13.45,44.48,1,94,67
+105,adventure-works\kevin2,Production Technician - WC10,2009-12-25,1986-09-19,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,13.45,47.88,1,90,65
+106,adventure-works\john4,Production Technician - WC10,2010-02-27,1986-09-28,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,13.45,46.13,1,92,66
+107,adventure-works\christopher0,Production Technician - WC10,2010-02-08,1986-10-01,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,13.45,47.35,1,91,65
+108,adventure-works\jinghao0,Production Supervisor - WC50,2008-12-08,1989-02-05,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,116.58,2,77,58
+109,adventure-works\alice0,Production Technician - WC50,2008-12-07,1978-01-26,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,35.99,1,95,67
+110,adventure-works\jun0,Production Technician - WC50,2008-12-14,1979-07-06,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,39.16,1,90,65
+111,adventure-works\suroor0,Production Technician - WC50,2008-12-17,1978-02-25,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,37.32,1,93,66
+112,adventure-works\john1,Production Technician - WC50,2009-01-01,1978-05-31,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,38.73,1,91,65
+113,adventure-works\linda0,Production Technician - WC50,2008-12-25,1987-07-17,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,35.09,1,96,68
+114,adventure-works\mindaugas0,Production Technician - WC50,2009-01-13,1978-05-07,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,34.73,1,97,68
+115,adventure-works\angela0,Production Technician - WC50,2009-01-20,1991-05-31,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,37.73,1,92,66
+116,adventure-works\michael2,Production Technician - WC50,2009-01-31,1974-05-03,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,33.88,1,98,69
+117,adventure-works\chad0,Production Technician - WC50,2009-02-18,1990-08-04,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,33.54,1,99,69
+118,adventure-works\don0,Production Technician - WC50,2009-02-13,1971-06-13,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,40.67,1,88,64
+119,adventure-works\michael4,Production Technician - WC50,2009-02-25,1989-06-15,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,36.37,1,94,67
+120,adventure-works\kitti0,Production Technician - WC50,2009-03-04,1987-06-06,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,11,40.22,1,89,64
+121,adventure-works\pilar0,Shipping and Receiving Supervisor,2009-01-02,1972-09-09,M,S,1,1,15,Shipping and Receiving,Inventory Management,Day,07:00:00,15:00:00,19.2308,65.25,2,93,66
+122,adventure-works\susan0,Stocker,2008-12-07,1978-02-17,F,S,0,1,15,Shipping and Receiving,Inventory Management,Evening,15:00:00,23:00:00,9,28.42,1,97,68
+123,adventure-works\vamsi0,Shipping and Receiving Clerk,2008-12-07,1977-03-18,M,M,0,1,15,Shipping and Receiving,Inventory Management,Evening,15:00:00,23:00:00,9.5,31.08,2,95,67
+124,adventure-works\kim0,Stocker,2008-12-26,1984-04-30,F,S,0,1,15,Shipping and Receiving,Inventory Management,Night,23:00:00,07:00:00,9,27.72,1,98,69
+125,adventure-works\matthias0,Shipping and Receiving Clerk,2009-01-20,1973-11-11,M,M,0,1,15,Shipping and Receiving,Inventory Management,Day,07:00:00,15:00:00,9.5,31.41,2,94,67
+126,adventure-works\jimmy0,Stocker,2009-02-26,1985-05-04,M,M,0,1,15,Shipping and Receiving,Inventory Management,Day,07:00:00,15:00:00,9,28.71,1,96,68
+127,adventure-works\david4,Production Supervisor - WC40,2009-01-03,1983-07-02,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,127.36,2,73,56
+128,adventure-works\paul0,Production Technician - WC40,2008-12-04,1980-11-13,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,15,85.07,1,68,54
+129,adventure-works\gary0,Production Technician - WC40,2008-12-22,1988-05-16,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,15,83.84,1,69,54
+130,adventure-works\rob1,Production Technician - WC40,2009-02-13,1973-08-04,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,15,80,1,71,55
+131,adventure-works\baris0,Production Technician - WC40,2009-02-15,1990-10-07,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,15,77.48,1,72,56
+132,adventure-works\nicole0,Production Technician - WC40,2009-02-22,1986-04-09,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,15,87.97,1,67,53
+133,adventure-works\michael1,Production Technician - WC40,2009-01-10,1991-01-04,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,15,81.14,1,70,55
+134,adventure-works\eric0,Production Supervisor - WC20,2009-01-14,1985-01-19,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,325.4,2,40,40
+135,adventure-works\ivo0,Production Technician - WC20,2008-12-04,1982-01-03,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"1,349.80",1,9,24
+136,adventure-works\sylvester0,Production Technician - WC20,2009-12-11,1970-11-12,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"3,313.16",1,4,22
+137,adventure-works\anibal0,Production Technician - WC20,2009-02-23,1974-09-05,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"1,518.53",1,8,24
+138,adventure-works\samantha0,Production Technician - WC20,2009-02-04,1987-11-22,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"1,810.92",1,7,23
+139,adventure-works\hung-fu0,Production Technician - WC20,2010-01-06,1971-10-23,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,#DIV/0!,1,0,20
+140,adventure-works\prasanna0,Production Technician - WC20,2010-01-22,1953-04-30,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"2,650.53",1,5,22
+141,adventure-works\min0,Production Technician - WC20,2010-01-24,1974-09-10,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"14,577.89",1,1,20
+142,adventure-works\olinda0,Production Technician - WC20,2010-03-04,1970-04-04,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"4,627.90",1,3,21
+143,adventure-works\krishna0,Production Technician - WC20,2010-02-13,1971-09-05,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"6,941.85",1,2,21
+144,adventure-works\paul1,Production Technician - WC20,2009-01-17,1990-11-04,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,14,"2,112.74",1,6,23
+145,adventure-works\cynthia0,Production Supervisor - WC30,2009-01-27,1981-08-18,F,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,139.73,2,69,54
+146,adventure-works\jianshuo0,Production Technician - WC30,2008-12-07,1989-06-25,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,9.5,144.62,1,36,38
+147,adventure-works\sandra0,Production Technician - WC30,2008-12-26,1975-11-05,F,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,9.5,140.71,1,37,38
+148,adventure-works\jason0,Production Technician - WC30,2009-01-14,1988-12-07,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,9.5,133.5,1,38,39
+149,adventure-works\andy0,Production Technician - WC30,2009-01-31,1983-10-20,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,9.5,130.07,1,39,39
+150,adventure-works\michael5,Production Technician - WC30,2009-02-26,1982-09-18,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,9.5,152.77,1,35,37
+151,adventure-works\rostislav0,Production Technician - WC30,2009-02-19,1977-09-13,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,9.5,123.65,1,40,40
+152,adventure-works\yuhong0,Production Supervisor - WC20,2009-02-01,1977-04-06,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,317.46,2,41,40
+153,adventure-works\hanying0,Production Technician - WC20,2008-12-16,1974-10-16,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,719.9,1,15,27
+154,adventure-works\raymond0,Production Technician - WC20,2008-12-23,1967-03-02,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,"1,166.23",1,10,25
+155,adventure-works\fadi0,Production Technician - WC20,2009-01-04,1989-02-15,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,650.8,1,16,28
+156,adventure-works\lane0,Production Technician - WC20,2009-01-11,1974-09-23,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,"1,060.21",1,11,25
+157,adventure-works\linda1,Production Technician - WC20,2009-02-03,1977-10-05,F,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,934.48,1,12,26
+158,adventure-works\shelley0,Production Technician - WC20,2009-03-07,1986-12-08,F,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,771.32,1,14,27
+159,adventure-works\terrence0,Production Technician - WC20,2009-02-16,1984-12-08,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,14,862.6,1,13,26
+160,adventure-works\jeff0,Production Supervisor - WC45,2009-01-21,1977-01-15,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,123.43,2,74,57
+161,adventure-works\kirk0,Production Technician - WC45,2008-12-15,1985-02-06,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,10,49.37,1,74,57
+162,adventure-works\laura0,Production Technician - WC45,2009-01-03,1980-12-25,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,10,48.71,1,75,57
+163,adventure-works\alex0,Production Technician - WC45,2009-02-08,1990-04-13,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,10,46.63,1,77,58
+164,adventure-works\andrew1,Production Technician - WC45,2009-03-06,1988-09-24,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,10,50.94,1,73,56
+165,adventure-works\chris0,Production Technician - WC45,2009-01-22,1988-12-16,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,10,47.24,1,76,58
+166,adventure-works\jack0,Production Supervisor - WC30,2009-02-21,1983-06-22,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,141.79,2,68,54
+167,adventure-works\david1,Production Technician - WC30,2008-12-02,1979-11-02,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,247.3,1,25,32
+168,adventure-works\garrett0,Production Technician - WC30,2008-12-07,1984-08-25,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,157.27,1,34,37
+169,adventure-works\susan1,Production Technician - WC30,2008-12-14,1983-04-02,F,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,182.34,1,31,35
+170,adventure-works\george0,Production Technician - WC30,2008-12-21,1977-04-16,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,230.59,1,26,33
+171,adventure-works\david3,Production Technician - WC30,2009-01-02,1981-08-03,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,171.74,1,32,36
+172,adventure-works\marc0,Production Technician - WC30,2009-01-16,1986-10-24,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,290.09,1,22,31
+173,adventure-works\eugene0,Production Technician - WC30,2009-01-21,1987-07-15,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,166.53,1,33,36
+174,adventure-works\benjamin0,Production Technician - WC30,2009-01-27,1986-01-05,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,207.82,1,28,34
+175,adventure-works\reed0,Production Technician - WC30,2009-02-02,1989-01-08,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,277.48,1,23,31
+176,adventure-works\david7,Production Technician - WC30,2009-02-14,1985-09-23,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,200.65,1,29,34
+177,adventure-works\russell1,Production Technician - WC30,2009-02-21,1982-02-11,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,257.61,1,24,32
+178,adventure-works\john3,Production Technician - WC30,2009-03-03,1982-03-24,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,222.05,1,27,33
+179,adventure-works\jan0,Production Technician - WC30,2009-03-05,1974-11-15,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,9.5,188.42,1,30,35
+180,adventure-works\katie0,Production Supervisor - WC20,2009-02-20,1984-11-18,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,302.35,2,42,41
+181,adventure-works\michael0,Production Technician - WC20,2008-12-09,1984-11-17,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,14,485.93,1,20,30
+182,adventure-works\nitin0,Production Technician - WC20,2008-12-28,1986-12-01,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,14,462.79,1,21,30
+183,adventure-works\barbara0,Production Technician - WC20,2009-01-22,1979-07-02,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,14,612.52,1,17,28
+184,adventure-works\john2,Production Technician - WC20,2009-02-09,1986-04-05,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,14,558.54,1,18,29
+185,adventure-works\stefen0,Production Technician - WC20,2009-02-28,1975-12-21,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,14,529.14,1,19,29
+186,adventure-works\shane0,Production Supervisor - WC45,2009-02-08,1990-05-24,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,25,121.79,2,75,57
+187,adventure-works\yvonne0,Production Technician - WC45,2008-12-09,1989-04-15,F,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,10,44.68,1,79,59
+188,adventure-works\douglas0,Production Technician - WC45,2008-12-27,1985-11-24,M,M,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,10,43.39,1,80,60
+189,adventure-works\janeth0,Production Technician - WC45,2009-01-15,1972-07-24,F,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,10,42.85,1,81,60
+190,adventure-works\robert0,Production Technician - WC45,2009-02-02,1985-02-28,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,10,41.63,1,82,61
+191,adventure-works\lionel0,Production Technician - WC45,2009-02-26,1988-03-14,M,S,0,1,7,Production,Manufacturing,Evening,15:00:00,23:00:00,10,45.25,1,78,59
+192,adventure-works\brenda0,Production Supervisor - WC40,2009-03-05,1983-02-28,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,25,133.33,2,71,55
+193,adventure-works\alejandro0,Production Technician - WC40,2008-12-06,1988-12-05,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,130.6,1,52,46
+194,adventure-works\fred0,Production Technician - WC40,2008-12-12,1989-06-25,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,154.57,1,47,43
+195,adventure-works\kevin1,Production Technician - WC40,2008-12-17,1985-12-25,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,109.92,1,58,49
+196,adventure-works\shammi0,Production Technician - WC40,2008-12-24,1980-10-04,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,128.13,1,53,46
+197,adventure-works\rajesh0,Production Technician - WC40,2008-12-31,1977-10-04,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,147.91,1,48,44
+198,adventure-works\lorraine0,Production Technician - WC40,2009-01-04,1988-11-26,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,144.89,1,49,44
+199,adventure-works\paula1,Production Technician - WC40,2009-01-12,1987-02-10,F,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,123.08,1,54,47
+200,adventure-works\frank0,Production Technician - WC40,2009-01-17,1987-09-06,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,116.21,1,56,48
+201,adventure-works\brian0,Production Technician - WC40,2009-01-29,1977-02-10,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,120.84,1,55,47
+202,adventure-works\tawana0,Production Technician - WC40,2009-02-05,1989-11-10,M,S,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,138.84,1,50,45
+203,adventure-works\ken1,Production Technician - WC40,2009-02-24,1981-05-28,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,136.11,1,51,45
+204,adventure-works\gabe0,Production Technician - WC40,2009-03-08,1988-05-10,M,M,0,1,7,Production,Manufacturing,Day,07:00:00,15:00:00,15,114.18,1,57,48
+205,adventure-works\lori0,Production Supervisor - WC45,2009-02-26,1980-07-18,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,25,118.11,2,76,58
+206,adventure-works\stuart0,Production Technician - WC45,2008-12-02,1962-09-13,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,10,39.99,1,84,62
+207,adventure-works\greg0,Production Technician - WC45,2008-12-02,1970-10-18,M,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,10,39.52,1,85,62
+208,adventure-works\scott0,Production Technician - WC45,2009-01-08,1987-02-10,M,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,10,38.44,1,86,63
+209,adventure-works\kathie0,Production Technician - WC45,2009-01-27,1990-11-01,F,M,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,10,38,1,87,63
+210,adventure-works\belinda0,Production Technician - WC45,2009-02-20,1969-09-17,F,S,0,1,7,Production,Manufacturing,Night,23:00:00,07:00:00,10,41.13,1,83,61
+211,adventure-works\hazem0,Quality Assurance Manager,2009-02-28,1977-10-26,M,S,1,1,13,Quality Assurance,Quality Assurance,Day,07:00:00,15:00:00,28.8462,125.15,2,80,60
+212,adventure-works\peng0,Quality Assurance Supervisor,2008-12-09,1976-03-18,M,M,1,1,13,Quality Assurance,Quality Assurance,Day,07:00:00,15:00:00,21.6346,92.71,2,81,60
+213,adventure-works\sootha0,Quality Assurance Technician,2010-02-23,1966-12-05,M,M,0,1,13,Quality Assurance,Quality Assurance,Night,23:00:00,07:00:00,10.5769,41.8,2,85,62
+214,adventure-works\andreas0,Quality Assurance Technician,2009-02-02,1989-03-28,M,M,0,1,13,Quality Assurance,Quality Assurance,Evening,15:00:00,23:00:00,10.5769,42.29,2,84,62
+215,adventure-works\mark0,Quality Assurance Technician,2009-01-15,1986-04-30,M,S,0,1,13,Quality Assurance,Quality Assurance,Day,07:00:00,15:00:00,10.5769,43.51,2,83,61
+216,adventure-works\sean0,Quality Assurance Technician,2008-12-28,1976-03-06,M,S,0,1,13,Quality Assurance,Quality Assurance,Day,07:00:00,15:00:00,10.5769,44.04,2,82,61
+217,adventure-works\zainal0,Document Control Manager,2009-01-04,1976-01-30,M,M,0,1,12,Document Control,Quality Assurance,Day,07:00:00,15:00:00,17.7885,82.95,2,77,58
+218,adventure-works\tengiz0,Control Specialist,2008-12-16,1990-04-28,M,S,0,1,12,Document Control,Quality Assurance,Night,23:00:00,07:00:00,16.8269,79.5,2,76,58
+219,adventure-works\sean1,Document Control Assistant,2009-01-22,1987-03-12,M,S,0,1,12,Document Control,Quality Assurance,Day,07:00:00,15:00:00,10.25,46.38,2,78,59
+220,adventure-works\karen0,Document Control Assistant,2009-02-09,1975-12-25,F,M,0,1,12,Document Control,Quality Assurance,Day,07:00:00,15:00:00,10.25,45.8,2,79,59
+221,adventure-works\chris1,Control Specialist,2009-03-06,1987-05-26,M,M,0,1,12,Document Control,Quality Assurance,Evening,15:00:00,23:00:00,16.8269,81.97,2,75,57
+222,adventure-works\ascott0,Master Scheduler,2008-12-12,1968-09-17,M,S,0,1,8,Production Control,Manufacturing,Day,07:00:00,15:00:00,23.5577,265.48,2,44,42
+223,adventure-works\sairaj0,Scheduling Assistant,2009-01-26,1987-12-22,M,M,0,1,8,Production Control,Manufacturing,Day,07:00:00,15:00:00,16,168.46,2,46,43
+224,adventure-works\william0,Scheduling Assistant,2009-01-07,1981-11-06,M,M,0,1,8,Production Control,Manufacturing,Day,07:00:00,15:00:00,16,176.3,2,45,42
+225,adventure-works\alan0,Scheduling Assistant,2009-02-13,1984-03-29,M,M,0,1,8,Production Control,Manufacturing,Evening,15:00:00,23:00:00,16,164.87,2,47,43
+226,adventure-works\brian1,Scheduling Assistant,2009-03-03,1984-08-11,M,M,0,1,8,Production Control,Manufacturing,Night,23:00:00,07:00:00,16,157.77,2,48,44
+227,adventure-works\gary1,Facilities Manager,2009-12-02,1971-02-18,M,M,1,1,14,Facilities and Maintenance,Executive General and Administration,Day,07:00:00,15:00:00,24.0385,92.4,2,86,63
+228,adventure-works\christian0,Maintenance Supervisor,2008-12-14,1976-01-18,M,M,1,1,14,Facilities and Maintenance,Executive General and Administration,Day,07:00:00,15:00:00,20.4327,70.08,2,92,66
+229,adventure-works\lori1,Janitor,2010-02-16,1970-07-31,F,M,0,1,14,Facilities and Maintenance,Executive General and Administration,Night,23:00:00,07:00:00,9.25,32.93,1,90,65
+230,adventure-works\stuart1,Janitor,2010-03-05,1971-12-17,M,M,0,1,14,Facilities and Maintenance,Executive General and Administration,Evening,15:00:00,23:00:00,9.25,34.2,1,88,64
+231,adventure-works\jo1,Janitor,2010-03-07,1954-04-24,F,M,0,1,14,Facilities and Maintenance,Executive General and Administration,Night,23:00:00,07:00:00,9.25,32.57,1,91,65
+232,adventure-works\pat0,Janitor,2010-01-27,1970-12-03,M,S,0,1,14,Facilities and Maintenance,Executive General and Administration,Evening,15:00:00,23:00:00,9.25,33.82,1,89,64
+233,adventure-works\magnus0,Facilities Administrative Assistant,2009-12-21,1971-08-27,M,M,0,1,14,Facilities and Maintenance,Executive General and Administration,Day,07:00:00,15:00:00,9.75,37.05,2,87,63
+234,adventure-works\laura1,Chief Financial Officer,2009-01-31,1976-01-06,F,M,1,1,16,Executive,Executive General and Administration,Day,07:00:00,15:00:00,60.0962,#DIV/0!,2,0,20
+235,adventure-works\paula0,Human Resources Manager,2008-12-06,1976-02-11,F,M,1,1,9,Human Resources,Executive General and Administration,Day,07:00:00,15:00:00,27.1394,222.69,2,54,47
+236,adventure-works\grant0,Human Resources Administrative Assistant,2009-02-25,1976-04-16,M,S,0,1,9,Human Resources,Executive General and Administration,Day,07:00:00,15:00:00,13.9423,119.1,2,53,46
+237,adventure-works\hao0,Human Resources Administrative Assistant,2009-02-06,1977-04-17,M,S,0,1,9,Human Resources,Executive General and Administration,Day,07:00:00,15:00:00,13.9423,121.39,2,52,46
+238,adventure-works\vidur0,Recruiter,2009-01-01,1984-08-01,M,S,0,1,9,Human Resources,Executive General and Administration,Day,07:00:00,15:00:00,18.2692,169.1,2,50,45
+239,adventure-works\mindy0,Benefits Specialist,2008-12-25,1984-11-20,F,M,0,1,9,Human Resources,Executive General and Administration,Day,07:00:00,15:00:00,16.5865,150.51,2,51,45
+240,adventure-works\willis0,Recruiter,2008-12-13,1978-07-18,M,S,0,1,9,Human Resources,Executive General and Administration,Day,07:00:00,15:00:00,18.2692,176.47,2,49,44
+241,adventure-works\david6,Accounts Manager,2009-01-30,1983-07-08,M,M,1,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,34.7356,264.4,2,57,48
+242,adventure-works\deborah0,Accounts Receivable Specialist,2008-12-18,1976-03-06,F,M,0,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,19,131.9,2,60,50
+243,adventure-works\candy0,Accounts Receivable Specialist,2009-01-06,1976-02-23,F,S,0,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,19,129.73,2,61,50
+244,adventure-works\bryan1,Accounts Receivable Specialist,2009-01-24,1984-09-20,M,S,0,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,19,125.14,2,62,51
+245,adventure-works\barbara1,Accountant,2009-02-18,1976-01-04,F,M,1,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,26.4423,193.76,2,58,49
+246,adventure-works\dragan0,Accounts Payable Specialist,2009-02-11,1977-02-14,M,M,0,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,19,123.15,2,63,51
+247,adventure-works\janet0,Accounts Payable Specialist,2009-03-01,1979-03-09,F,M,0,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,19,118.9,2,64,52
+248,adventure-works\mike0,Accountant,2009-03-08,1979-07-01,M,S,1,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,26.4423,190.48,2,59,49
+249,adventure-works\wendy0,Finance Manager,2008-12-25,1984-10-11,F,S,1,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,43.2692,348.59,2,55,47
+250,adventure-works\sheela0,Purchasing Manager,2011-02-25,1978-02-10,F,S,1,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,30,289.78,2,49,44
+251,adventure-works\mikael0,Buyer,2009-02-10,1984-08-17,M,S,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,131.6,2,59,49
+252,adventure-works\arvind0,Buyer,2009-02-28,1974-08-21,M,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,126.82,2,60,50
+253,adventure-works\linda2,Buyer,2009-12-17,1970-11-30,F,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,141.54,2,56,48
+254,adventure-works\fukiko0,Buyer,2010-01-04,1970-11-24,M,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,139.06,2,57,48
+255,adventure-works\gordon0,Buyer,2010-01-11,1966-11-29,M,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,159.06,2,52,46
+256,adventure-works\frank2,Buyer,2010-01-23,1952-05-12,M,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,133.87,2,58,49
+257,adventure-works\eric2,Buyer,2010-01-27,1972-09-17,M,S,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,149.91,2,54,47
+258,adventure-works\erin0,Buyer,2010-01-31,1971-01-04,F,S,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,156.06,2,53,46
+259,adventure-works\ben0,Buyer,2010-03-09,1973-06-03,M,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,18.2692,147.18,2,55,47
+260,adventure-works\annette0,Purchasing Assistant,2010-12-06,1978-01-29,F,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,12.75,118.01,2,50,45
+261,adventure-works\reinout0,Purchasing Assistant,2010-12-25,1978-01-17,M,M,0,1,5,Purchasing,Inventory Management,Day,07:00:00,15:00:00,12.75,115.7,2,51,45
+262,adventure-works\david5,Assistant to the Chief Financial Officer,2009-01-12,1964-06-21,M,S,0,1,10,Finance,Executive General and Administration,Day,07:00:00,15:00:00,13.4615,104.29,2,56,48
+263,adventure-works\jean0,Information Services Manager,2008-12-11,1975-12-13,F,S,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,50.4808,311.03,2,65,52
+264,adventure-works\stephanie0,Network Manager,2009-02-04,1984-03-25,F,S,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,39.6635,224.95,2,68,54
+265,adventure-works\ashvini0,Network Administrator,2008-12-04,1977-03-27,M,S,0,1,11,Information Services,Executive General and Administration,Evening,15:00:00,23:00:00,32.4519,175.54,2,70,55
+266,adventure-works\peter1,Network Administrator,2009-02-23,1980-05-28,M,S,0,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,32.4519,181.38,2,69,54
+267,adventure-works\karen1,Application Specialist,2009-02-16,1978-05-19,F,S,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,27.4038,135.3,2,74,57
+268,adventure-works\ramesh0,Application Specialist,2009-02-03,1988-03-13,M,S,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,27.4038,139.6,2,73,56
+269,adventure-works\dan0,Application Specialist,2009-01-11,1987-05-26,M,M,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,27.4038,141.54,2,72,56
+270,adventure-works\françois0,Database Administrator,2009-01-17,1975-05-17,M,S,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,38.4615,225.57,2,67,53
+271,adventure-works\dan1,Database Administrator,2009-01-22,1976-01-06,M,M,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,38.4615,228.98,2,66,53
+272,adventure-works\janaina0,Application Specialist,2008-12-23,1985-01-30,F,M,1,1,11,Information Services,Executive General and Administration,Day,07:00:00,15:00:00,27.4038,146.15,2,71,55
+273,adventure-works\brian3,Vice President of Sales,2011-02-15,1977-06-06,M,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,72.1154,"6,007.37",2,10,25
+274,adventure-works\stephen0,North American Sales Manager,2011-01-04,1951-10-17,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,48.101,"2,650.08",2,14,27
+275,adventure-works\michael9,Sales Representative,2011-05-31,1968-12-25,M,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,324.28,2,38,39
+276,adventure-works\linda3,Sales Representative,2011-05-31,1980-02-27,F,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,539.38,2,27,33
+277,adventure-works\jillian0,Sales Representative,2011-05-31,1962-08-29,F,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,625.77,2,24,32
+278,adventure-works\garrett1,Sales Representative,2011-05-31,1975-02-04,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,404.54,2,33,36
+279,adventure-works\tsvi0,Sales Representative,2011-05-31,1974-01-18,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,487.41,2,29,34
+280,adventure-works\pamela0,Sales Representative,2011-05-31,1974-12-06,F,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,704.68,2,22,31
+281,adventure-works\shu0,Sales Representative,2011-05-31,1968-03-09,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,560.13,2,26,33
+282,adventure-works\josé1,Sales Representative,2011-05-31,1963-12-11,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,442.94,2,31,35
+283,adventure-works\david8,Sales Representative,2011-05-31,1974-02-11,M,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,674.04,2,23,31
+284,adventure-works\tete0,Sales Representative,2012-09-30,1978-01-05,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,315.97,2,39,39
+285,adventure-works\syed0,Pacific Sales Manager,2013-03-14,1975-01-11,M,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,48.101,"1,669.55",2,20,30
+286,adventure-works\lynn0,Sales Representative,2013-05-30,1977-02-14,F,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,351.31,2,36,38
+287,adventure-works\amy0,European Sales Manager,2012-04-16,1957-09-20,F,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,48.101,"1,590.05",2,21,30
+288,adventure-works\rachel0,Sales Representative,2013-05-30,1975-07-09,F,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,371.11,2,35,37
+289,adventure-works\jae0,Sales Representative,2012-05-30,1968-03-17,F,M,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,341.81,2,37,38
+290,adventure-works\ranjit0,Sales Representative,2012-05-30,1975-09-30,M,S,1,1,3,Sales,Sales and Marketing,Day,07:00:00,15:00:00,23.0769,382.03,2,34,37
